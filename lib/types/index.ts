@@ -13,6 +13,7 @@ export type PostStatus =
   "Đã duyệt" | "Còn phòng" | "Cần kiểm chứng" | "Đã có báo cáo" | "Đã từ chối";
 
 export type RoomPost = {
+  rentComparison?: { monthly: number; count: number; minArea: number; maxArea: number } | null;
   contentKind?: "listing" | "discussion";
   verificationStatus?: string;
   isReference?: boolean;

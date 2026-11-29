@@ -1,3 +1,4 @@
+import { rentComparison } from "./rent-comparison";
 import { getDatabasePool, hasDatabaseConfig } from "@/lib/server/mysql-pool";
 import {
   getCommunityPostById,
@@ -65,6 +66,7 @@ export async function getPublicThreadPost(id: string) {
         ...listing,
         commentCount: await getCommunityCommentCount(id),
       }),
+      rentComparison: rentComparison(listing),
       imageUrls: (images as { id: string }[]).map((i) => "/api/images/" + i.id),
     };
   }
@@ -76,7 +78,7 @@ export async function getPublicThreadPost(id: string) {
       typeof value === "object" &&
       (value as { externalId?: unknown }).externalId === id,
   );
-  return listing
-    ? normalizeToRoomPost(listing as Record<string, unknown>)
-    : null;
+  if (!listing) return null;
+  const row = listing as Record<string, unknown>;
+  return { ...normalizeToRoomPost(row), rentComparison: rentComparison(row) };
 }

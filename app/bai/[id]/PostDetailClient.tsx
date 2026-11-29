@@ -164,6 +164,13 @@ export default function PostDetailClient({ id }: { id: string }) {
                     {post.address || post.clusterName}
                   </p>
                   <hr />
+                  {post.rentComparison && (
+                    <section aria-label="So sánh giá đăng">
+                      <h2>Giá đăng của phòng tương tự</h2>
+                      <p>Trung vị <strong>{post.rentComparison.monthly.toLocaleString("vi-VN")} đ/tháng</strong> từ {post.rentComparison.count} tin tại {post.clusterName}, diện tích {post.rentComparison.minArea}–{post.rentComparison.maxArea} m².</p>
+                      <p>Mẫu tin công khai thu thập ngày 29/11/2026, có cả bài đăng cũ.</p>
+                    </section>
+                  )}
                   <h2>Không gian & thông tin phòng</h2>
                 </>
               )}

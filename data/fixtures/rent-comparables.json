@@ -1,0 +1,477 @@
+[
+  {
+    "ids": [
+      "53189ea454a8137d3672a48a"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 22,
+    "rent": 1300000
+  },
+  {
+    "ids": [
+      "036d4334c3e923449ec8cfb3"
+    ],
+    "cluster": "hai-chau",
+    "area": 30,
+    "rent": 2500000
+  },
+  {
+    "ids": [
+      "f6f2864ec0677ba29150bb86"
+    ],
+    "cluster": "bach-khoa-su-pham",
+    "area": 20,
+    "rent": 3200000
+  },
+  {
+    "ids": [
+      "cb0b4e2fbc6f4a3fa09f7637"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 25,
+    "rent": 3300000
+  },
+  {
+    "ids": [
+      "1b45319ba56bb32e4dded22a"
+    ],
+    "cluster": "hai-chau",
+    "area": 37,
+    "rent": 3500000
+  },
+  {
+    "ids": [
+      "af8b6e1d8bfcf099ab1cd580"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 24,
+    "rent": 2800000
+  },
+  {
+    "ids": [
+      "4f9ec8d930738c92dce3a7df"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 24,
+    "rent": 3000000
+  },
+  {
+    "ids": [
+      "ac066aff8716ccdbfdbe09a6"
+    ],
+    "cluster": "bach-khoa-su-pham",
+    "area": 20,
+    "rent": 1600000
+  },
+  {
+    "ids": [
+      "a4a9cffd580b3c5006746fd0"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 15,
+    "rent": 4000000
+  },
+  {
+    "ids": [
+      "f393d915df50cae2776c8eb3"
+    ],
+    "cluster": "cam-le",
+    "area": 40,
+    "rent": 5600000
+  },
+  {
+    "ids": [
+      "f5eaf011e05c0a0c471f91d5"
+    ],
+    "cluster": "son-tra",
+    "area": 15,
+    "rent": 3600000
+  },
+  {
+    "ids": [
+      "cbbae6e58d904cc2f4459379"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 20,
+    "rent": 4000000
+  },
+  {
+    "ids": [
+      "437135df7cc65572907ba4b8"
+    ],
+    "cluster": "bach-khoa-su-pham",
+    "area": 14,
+    "rent": 2200000
+  },
+  {
+    "ids": [
+      "dabc392cc589a5bb836af897"
+    ],
+    "cluster": "hai-chau",
+    "area": 14,
+    "rent": 2100000
+  },
+  {
+    "ids": [
+      "60f44b6e13393f1a7dc5b01f"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 40,
+    "rent": 3900000
+  },
+  {
+    "ids": [
+      "38437670599543351586310d"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 13,
+    "rent": 3000000
+  },
+  {
+    "ids": [
+      "c3eca248b4709b341fcbc6a4"
+    ],
+    "cluster": "hai-chau",
+    "area": 35,
+    "rent": 4000000
+  },
+  {
+    "ids": [
+      "969934f27c0b3cf66230fa3a"
+    ],
+    "cluster": "hai-chau",
+    "area": 16,
+    "rent": 2500000
+  },
+  {
+    "ids": [
+      "040edb341522c47bfe668009"
+    ],
+    "cluster": "hoa-cuong",
+    "area": 30,
+    "rent": 20000000
+  },
+  {
+    "ids": [
+      "7a69f8b78704932fe0d5de00"
+    ],
+    "cluster": "bach-khoa-su-pham",
+    "area": 20,
+    "rent": 2500000
+  },
+  {
+    "ids": [
+      "084146733bbdd8a3879da4af"
+    ],
+    "cluster": "cam-le",
+    "area": 35,
+    "rent": 4000000
+  },
+  {
+    "ids": [
+      "2e8aa308b781131c4d1267d5"
+    ],
+    "cluster": "hai-chau",
+    "area": 15,
+    "rent": 1700000
+  },
+  {
+    "ids": [
+      "dee7900fd6c2d9a6ffdeecfa"
+    ],
+    "cluster": "cam-le",
+    "area": 40,
+    "rent": 4500000
+  },
+  {
+    "ids": [
+      "478ccea0b238978e13415072",
+      "6f43b6e175f1ec7eed6f3730"
+    ],
+    "cluster": "hai-chau",
+    "area": 35,
+    "rent": 4000000
+  },
+  {
+    "ids": [
+      "9071070b6fa4788351a97dbd"
+    ],
+    "cluster": "cam-le",
+    "area": 35,
+    "rent": 3300000
+  },
+  {
+    "ids": [
+      "d541192ffe68673b5edf5c40"
+    ],
+    "cluster": "hai-chau",
+    "area": 70,
+    "rent": 6000000
+  },
+  {
+    "ids": [
+      "ae4538adcf3517aede27dcc6"
+    ],
+    "cluster": "bach-khoa-su-pham",
+    "area": 20,
+    "rent": 3000000
+  },
+  {
+    "ids": [
+      "bf0ebadb6c7a7dcaf4776686"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 25,
+    "rent": 1500000
+  },
+  {
+    "ids": [
+      "68d9531ef0038e8f7e2a07c5"
+    ],
+    "cluster": "cam-le",
+    "area": 20,
+    "rent": 1800000
+  },
+  {
+    "ids": [
+      "de996e9e853ac01dc5a739cd"
+    ],
+    "cluster": "hai-chau",
+    "area": 30,
+    "rent": 2800000
+  },
+  {
+    "ids": [
+      "af06378ebd066ecaf117a522"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 20,
+    "rent": 2200000
+  },
+  {
+    "ids": [
+      "dcae8485585075a9cb026234"
+    ],
+    "cluster": "bach-khoa-su-pham",
+    "area": 20,
+    "rent": 1600000
+  },
+  {
+    "ids": [
+      "cd2d9c78d5ad6771f869b2c7"
+    ],
+    "cluster": "hai-chau",
+    "area": 16,
+    "rent": 1700000
+  },
+  {
+    "ids": [
+      "b0dfa430736065ab8efd28fc"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 45,
+    "rent": 6000000
+  },
+  {
+    "ids": [
+      "fb6f86d9facdc6625326ad60",
+      "e41a7a16cd4186d28e7480f6"
+    ],
+    "cluster": "hai-chau",
+    "area": 20,
+    "rent": 1000000
+  },
+  {
+    "ids": [
+      "324f2c015c98b200ff54757a"
+    ],
+    "cluster": "cam-le",
+    "area": 18,
+    "rent": 1200000
+  },
+  {
+    "ids": [
+      "e9f982aeb7e131f18cf49b02"
+    ],
+    "cluster": "hai-chau",
+    "area": 18.5,
+    "rent": 1850000
+  },
+  {
+    "ids": [
+      "0e2b74e743718bb68b0d0457"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 24,
+    "rent": 1300000
+  },
+  {
+    "ids": [
+      "7b3e0c2cdba5db5993b8b8d1"
+    ],
+    "cluster": "cam-le",
+    "area": 30,
+    "rent": 1900000
+  },
+  {
+    "ids": [
+      "3308525745512d0c41eeb868",
+      "3c72c958947ed4209970d65a"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 25,
+    "rent": 3000000
+  },
+  {
+    "ids": [
+      "a5425307d2b493c4f28ed6c4"
+    ],
+    "cluster": "bach-khoa-su-pham",
+    "area": 29,
+    "rent": 2200000
+  },
+  {
+    "ids": [
+      "a09c65d4e06b4b02b24a223c"
+    ],
+    "cluster": "hai-chau",
+    "area": 20,
+    "rent": 2300000
+  },
+  {
+    "ids": [
+      "dcb86776c1eedaf80e8c0e2f"
+    ],
+    "cluster": "hai-chau",
+    "area": 30,
+    "rent": 2500000
+  },
+  {
+    "ids": [
+      "8f7dd7b241517459e6e48ee2"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 35,
+    "rent": 2500000
+  },
+  {
+    "ids": [
+      "8809f9e93cc18c19561ac480"
+    ],
+    "cluster": "cam-le",
+    "area": 35,
+    "rent": 2500000
+  },
+  {
+    "ids": [
+      "f5738e161b377571efe8f1d7"
+    ],
+    "cluster": "bach-khoa-su-pham",
+    "area": 22,
+    "rent": 2400000
+  },
+  {
+    "ids": [
+      "5e279c554c10d33796ea8b6f"
+    ],
+    "cluster": "hai-chau",
+    "area": 25,
+    "rent": 2500000
+  },
+  {
+    "ids": [
+      "af00e426777512c62c18628e"
+    ],
+    "cluster": "bach-khoa-su-pham",
+    "area": 30,
+    "rent": 1800000
+  },
+  {
+    "ids": [
+      "0b51c56f0fe2d19869b5c8d6"
+    ],
+    "cluster": "hai-chau",
+    "area": 12,
+    "rent": 1500000
+  },
+  {
+    "ids": [
+      "c22cc206ecbd8144ca77b821"
+    ],
+    "cluster": "hai-chau",
+    "area": 40,
+    "rent": 2000000
+  },
+  {
+    "ids": [
+      "3d2ad6a7bf35263cdcedba0d"
+    ],
+    "cluster": "bach-khoa-su-pham",
+    "area": 25,
+    "rent": 1700000
+  },
+  {
+    "ids": [
+      "b57a6befe810722a09766c50"
+    ],
+    "cluster": "ngu-hanh-son",
+    "area": 16,
+    "rent": 2000000
+  },
+  {
+    "ids": [
+      "b91d370dfb1f200322bc8fd9"
+    ],
+    "cluster": "hai-chau",
+    "area": 45,
+    "rent": 1200000
+  },
+  {
+    "ids": [
+      "288f84bc5a51c2309cb162e6"
+    ],
+    "cluster": "hai-chau",
+    "area": 25,
+    "rent": 1800000
+  },
+  {
+    "ids": [
+      "389d67598691d6e5ce150ac6"
+    ],
+    "cluster": "hai-chau",
+    "area": 14,
+    "rent": 2800000
+  },
+  {
+    "ids": [
+      "18e4819691ec89be2e90f378"
+    ],
+    "cluster": "bach-khoa-su-pham",
+    "area": 12,
+    "rent": 600000
+  },
+  {
+    "ids": [
+      "8b62f8597263121f0b07514b"
+    ],
+    "cluster": "cam-le",
+    "area": 26,
+    "rent": 1800000
+  },
+  {
+    "ids": [
+      "3d25a7921ccd863f15029dab"
+    ],
+    "cluster": "cam-le",
+    "area": 35,
+    "rent": 2500000
+  },
+  {
+    "ids": [
+      "7a2281a65c808698406cabb2"
+    ],
+    "cluster": "son-tra",
+    "area": 20,
+    "rent": 2500000
+  }
+]
