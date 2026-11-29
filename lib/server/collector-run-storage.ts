@@ -9,6 +9,8 @@ export type CollectorRunRecord = {
   configured: number;
   collected: number;
   duplicates: number;
+  inserted?: number | null;
+  refreshed?: number | null;
   errors: number;
 };
 

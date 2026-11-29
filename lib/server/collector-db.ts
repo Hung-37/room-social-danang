@@ -54,7 +54,9 @@ export async function listCollectorRunsDb(limit = 50): Promise<CollectorRunRecor
   const safeLimit = Math.min(Math.max(Math.floor(limit), 1), 100);
   const [rows] = await getPool().query(
     `SELECT status, configured_sources AS configured, collected_count AS collected,
-            duplicate_count AS duplicates, error_count AS errors, started_at AS ranAt
+            duplicate_count AS duplicates, error_count AS errors, started_at AS ranAt,
+            CAST(JSON_EXTRACT(details, '$.inserted') AS UNSIGNED) AS inserted,
+            CAST(JSON_EXTRACT(details, '$.refreshed') AS UNSIGNED) AS refreshed
        FROM collector_runs ORDER BY started_at DESC LIMIT ${safeLimit}`
   );
   return rows as CollectorRunRecord[];

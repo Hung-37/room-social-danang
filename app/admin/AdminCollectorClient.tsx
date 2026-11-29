@@ -5,6 +5,7 @@ import { roomPhotos } from "@/lib/policies/room-photos.js";
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { collectorOutcomeMessage } from "./collector-outcome";
 
 type Source = {
   id: string;
@@ -158,6 +159,8 @@ type DashboardStats = {
     ranAt: string;
     collected: number;
     duplicates: number;
+    inserted?: number | null;
+    refreshed?: number | null;
     errors: number;
   } | null;
 };
@@ -532,11 +535,7 @@ export default function AdminCollectorClient({
           );
         }
       } else if (payload.meta?.configured > 0) {
-        setMessage(
-          payload.meta.status === "partial"
-            ? `Thu thập chưa hoàn tất: ${payload.meta.collected} tin, trạng thái lưu ${String(payload.meta.persistence?.status ?? "unknown")}. Kiểm tra lỗi nguồn và MySQL.`
-            : `Đã hoàn tất thu thập. Thu được ${payload.meta.collected} bài từ ${payload.meta.configured} nguồn.`,
-        );
+        setMessage(collectorOutcomeMessage(payload));
         loadListings();
       } else {
         setMessage("Chưa có nguồn nào được bật.");
@@ -1192,6 +1191,12 @@ export default function AdminCollectorClient({
                   : collectorStatus?.lastRun
                     ? `Lần chạy gần nhất: ${new Date(collectorStatus.lastRun.ranAt).toLocaleString("vi-VN")}.`
                     : "Chưa có lượt collector nào được ghi nhận."}
+              {collectorStatus?.lastRun && (
+                <span> Bỏ qua do trùng: {collectorStatus.lastRun.duplicates}.
+                  {collectorStatus.lastRun.inserted != null && collectorStatus.lastRun.refreshed != null &&
+                    ` Tin mới: ${collectorStatus.lastRun.inserted}. Tin đã có, cập nhật lại: ${collectorStatus.lastRun.refreshed}.`}
+                </span>
+              )}
             </p>
 
             <div className="admin-section-head">

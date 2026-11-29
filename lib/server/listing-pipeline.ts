@@ -45,6 +45,7 @@ export async function processListings(
   let duplicateCount =
     (options.duplicates || 0) + selected.length - listings.length;
   let saved = 0;
+  const breakdown = { inserted: 0, refreshed: 0 };
   const persistenceErrors: string[] = [];
   if (listings.length) {
     if (!hasDatabaseConfig())
@@ -66,7 +67,7 @@ export async function processListings(
         const candidates = await filterStoredDuplicates(connection, listings);
         duplicateCount += listings.length - candidates.length;
         listings = candidates;
-        saved = await saveListings(listings, connection);
+        saved = await saveListings(listings, connection, breakdown);
         if (saved !== listings.length)
           persistenceErrors.push("Không lưu đủ tin vào MySQL.");
       });
@@ -79,6 +80,7 @@ export async function processListings(
     status: errorCount ? "partial" : "completed",
     configured: options.configured || 0,
     collected: listings.length,
+    ...breakdown,
     duplicates: duplicateCount,
     errors: errorCount,
     rejected: rejected.length,
@@ -114,6 +116,7 @@ export async function processListings(
             : "error",
       saved,
       databaseSaved: saved,
+      ...breakdown,
       logSaved,
       errors: persistenceErrors,
       storage: "mysql",

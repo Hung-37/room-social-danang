@@ -47,6 +47,7 @@ export async function filterStoredDuplicates<T extends Listing>(connection: Pool
 export async function saveListings(
   listings: Listing[],
   existingConnection?: PoolConnection,
+  breakdown?: { inserted: number; refreshed: number },
 ) {
   if (!hasDatabaseConfig()) {
     console.log("Database not configured, skipping save");
@@ -92,6 +93,15 @@ export async function saveListings(
           listing.ownerExternalId ?? null,
         ]);
         try {
+          // The collector holds the listing write lock across this lookup and upsert.
+          let inserted = 0;
+          if (breakdown) {
+            const ids = [...new Set(batch.map(item => item.externalId))];
+            const [existing] = await connection.query<RowDataPacket[]>(
+              "SELECT external_id FROM listings WHERE external_id IN (?)", [ids],
+            );
+            inserted = ids.length - existing.length;
+          }
           await connection.query(
             `INSERT INTO listings
             (external_id, title, summary, price, area_m2, address, phone, image_url, cluster_id, source_name, source_url, permission, verification_status, trust_score, owner_external_id)
@@ -106,6 +116,10 @@ export async function saveListings(
             values,
           );
           saved += batch.length;
+          if (breakdown) {
+            breakdown.inserted += inserted;
+            breakdown.refreshed += batch.length - inserted;
+          }
         } catch (error) {
           const message =
             error instanceof Error ? error.message : String(error);
